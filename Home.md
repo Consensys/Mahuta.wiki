@@ -1,17 +1,14 @@
 Welcome to the IPFS-Store wiki!
 
-# Summary
 
-## Overview
-[Overview](Overview)
 
-## Getting started
+## [Getting started](1.-Getting-started)
 
-## Configuration
+## [Configuration](2.-Configuration)
 
-## API Documentation
+## [API Documentation](3.-API-Documentation)
 
-## Client documentation
+## [Clients](4.-Clients)
 
-## Examples
+## [Examples](5.-Examples)
 
