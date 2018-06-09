@@ -8,7 +8,9 @@ Welcome to the IPFS-Store wiki!
 
 ###### [API Documentation](3.-API-Documentation)
 
-###### [Clients](4.-Clients)
+###### [Query](4.-Query)
 
-###### [Examples](5.-Examples)
+###### [Clients](5.-Clients)
+
+###### [Examples](6.-Examples)
 
